@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ALLOQX — OTC Signal Scanner</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="brand">ALLO<span>QX</span></div><div class="sub">AI-ASSISTED OTC SIGNAL SCANNER</div><div class="clock" id="clock">Dhaka time · --:--:--</div></header>
+<main>
+<section class="toolbar">
+  <label>QUOTEX OTC PAIR<select id="symbol"><option value="">Loading symbols…</option></select></label>
+  <button id="scan">SCAN NOW</button><span class="pill">15 SECOND</span>
+</section>
+<section class="hero">
+  <div><div class="muted">CURRENT SCANNER OUTPUT</div><div id="signal" class="signal wait">WAITING</div><div id="reason" class="reason">Choose a pair to start scanning.</div></div>
+  <div class="score"><div class="muted">SETUP SCORE</div><strong id="score">—</strong><small>Rule-based confirmation, not a win probability</small></div>
+</section>
+<section class="grid">
+  <article><small>EMA 9</small><b id="ema9">—</b></article><article><small>EMA 21</small><b id="ema21">—</b></article>
+  <article><small>RSI (14)</small><b id="rsi">—</b></article><article><small>LAST PRICE</small><b id="price">—</b></article>
+  <article><small>SUPPORT</small><b id="support">—</b></article><article><small>RESISTANCE</small><b id="resistance">—</b></article>
+</section>
+<section class="panel"><div class="panelhead"><b>MARKET STATUS</b><span id="status">Connecting…</span></div><p id="detail">ALLOQX uses closed 15-second candles and skips incomplete or missing data.</p><div class="bar"><i id="bar"></i></div><div class="legend"><span>BUY confirmations</span><span>SELL confirmations</span></div></section>
+<footer>ALLOQX v1.0 · Asia/Dhaka (UTC+6) · Data: OTCFeed · Telegram updates OFF<br>Signals are educational indicators only. No trades are placed. No accuracy or profit is guaranteed.</footer>
+</main><script src="/app.js"></script>
+</body></html>
